@@ -49,7 +49,7 @@ export default function Home() {
             <div className="profile-3d-box">
               <div className="profile-image">
                 <img
-                  src="/profile.jpg"
+                  src="/prot.jpg"
                   alt="Sudipto Biswas"
                 />
               </div>
