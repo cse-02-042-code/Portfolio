@@ -27,3 +27,7 @@ Also verify the skill list, project descriptions, degree title, university name,
 ## Deploy
 
 Push the project to GitHub, import the repository into Vercel, and deploy. Vercel detects Next.js automatically.
+=======
+# Portfolio
+A modern and responsive personal portfolio website showcasing my skills, projects, education, and experience as a Computer Science and Engineering (CSE) graduate.
+>>>>>>> d642ada85a76a4ad45c7e2b4a3ec51dfc5f5f857
