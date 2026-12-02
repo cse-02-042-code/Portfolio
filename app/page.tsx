@@ -45,24 +45,25 @@ export default function Home() {
 
 
 
-          <div className="profile-3d-wrapper">
-            <div className="profile-3d-box">
-              <div className="profile-image">
-                <img
-                  src="/prot.jpg"
-                  alt="Sudipto Biswas"
-                />
-              </div>
-              <div className="profile-caption">
+          <div className="profile-header-row">
+            {/* বাম পাশে গোল ছবি */}
+            <div className="profile-circle">
+              <img src="/job.png" alt="Sudipto Biswas" />
+            </div>
+
+            {/* ছবির ডান পাশের অংশ (উপরে নাম, মাঝে দাগ, নিচে স্ট্যাটাস) */}
+            <div className="profile-info-side">
+              <div className="profile-name">
                 <span>✦</span> SUDIPTO BISWAS
+              </div>
+
+              <div className="profile-divider"></div>
+
+              <div className="availability">
+                <i /> OPEN TO OPPORTUNITIES
               </div>
             </div>
           </div>
-
-          <div className="availability">
-            <i /> OPEN TO OPPORTUNITIES
-          </div>
-
 
           <p className="eyebrow">HELLO, I&apos;M</p>
           <h1>Sudipto<br /><span>Biswas.</span></h1>

@@ -665,96 +665,85 @@ h1 span,
     }
 }
 
-/* =========================================
+/* 
    Profile 3D Box Styles (Matches your JSX)
-   ========================================= */
+ */
 
-.profile-3d-wrapper {
-    perspective: 1000px;
-    display: flex;
-    justify-content: flex-start;
-    margin-bottom: 35px;
-    /* অ্যাভেইলেবিলিটি ব্যাজের সাথে গ্যাপ */
-}
-
-.profile-3d-box {
-    width: 200px;
-    /* ছবির সাইজ কিউট করা হয়েছে */
-    background: rgba(16, 24, 32, 0.6);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    border: 1px solid rgba(168, 240, 116, 0.2);
-    border-radius: 24px;
-    padding: 12px;
-    box-shadow:
-        0 20px 40px rgba(0, 0, 0, 0.6),
-        0 0 25px rgba(168, 240, 116, 0.1);
-    transform: rotateY(-6deg) rotateX(3deg);
-    transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
-    position: relative;
-    overflow: hidden;
-}
-
-.profile-3d-box:hover {
-    transform: rotateY(0deg) rotateX(0deg) translateY(-8px);
-    box-shadow:
-        0 30px 60px rgba(0, 0, 0, 0.8),
-        0 0 35px rgba(168, 240, 116, 0.25);
-    border-color: rgba(168, 240, 116, 0.6);
-}
-
-.profile-image {
-    width: 100%;
-    border-radius: 16px;
-    overflow: hidden;
-    position: relative;
-}
-
-.profile-image img {
-    width: 100%;
-    height: auto;
-    display: block;
-    object-fit: cover;
-    aspect-ratio: 4/5;
-    /* প্রফেশনাল পোর্ট্রেট সাইজ */
-    transition: transform 0.4s ease;
-}
-
-.profile-3d-box:hover .profile-image img {
-    transform: scale(1.05);
-}
-
-.profile-caption {
-    font-family: 'DM Mono', monospace;
-    font-size: 11px;
-    letter-spacing: 1.5px;
-    color: #edf4f3;
-    margin-top: 12px;
-    margin-bottom: 4px;
-    text-align: center;
-    font-weight: 500;
+/* ছবি ও টেক্সট পাশাপাশি রাখার জন্য */
+.profile-header-row {
     display: flex;
     align-items: center;
+    gap: 18px;
+    margin-bottom: 24px;
+}
+
+/* গোল ছবির ডিজাইন */
+.profile-circle {
+    width: 82px;
+    height: 82px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 2px solid rgba(255, 255, 255, 0.15);
+    background-color: #ffffff;
+    flex-shrink: 0;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+.profile-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 54% 15%;
+    /* ছবির ভেতর মুখ ও কাঁধ মাঝামাঝি রাখতে */
+    transform: scale(1.1);
+}
+
+/* ডান পাশের টেক্সট ও দাগের কন্টেইনার */
+.profile-info-side {
+    display: flex;
+    flex-direction: column;
     justify-content: center;
+    padding-top: 12px;
+    /* লেখা ও দাগ আরেকটু নিচে নামানোর জন্য */
     gap: 6px;
 }
 
-.profile-caption span {
-    color: var(--green);
-    font-size: 14px;
+/* নামের মার্জিন রিসেট */
+.profile-name {
+    margin: 0 !important;
+    line-height: 1.2;
 }
 
-/* মোবাইল রেস্পন্সিভ */
-@media (max-width: 760px) {
-    .profile-3d-wrapper {
-        justify-content: center;
-        /* মোবাইলে ছবি মাঝখানে থাকবে */
-    }
+/* মাঝবরাবর দাগ */
+.profile-divider {
+    width: 100%;
+    min-width: 195px;
+    height: 1px;
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0.25), rgba(255, 255, 255, 0.04));
+    margin: 2px 0;
+}
 
-    .profile-3d-box {
-        width: 220px;
-        /* মোবাইলে একটু ছোট */
-        transform: none;
-        /* মোবাইলে 3D টিল্ট সোজা হবে */
-    }
+/* দাগের নিচের OPEN TO OPPORTUNITIES অংশ */
+.availability {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 1.2px;
+    color: #9ca3af;
+    margin: 0 !important;
+    line-height: 1.2;
+    background: transparent !important;
+    border: none !important;
+    padding: 0 !important;
+}
+
+.availability i {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background-color: #a3e635;
+    box-shadow: 0 0 8px #a3e635;
+    display: inline-block;
 }
